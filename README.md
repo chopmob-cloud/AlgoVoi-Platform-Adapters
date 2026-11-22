@@ -1,7 +1,3 @@
-> **AlgoVoi is available for acquisition** — [docs.algovoi.co.uk/acquisition](https://docs.algovoi.co.uk/acquisition)
-
----
-
 # AlgoVoi Platform Adapters
 
 Drop-in payment adapters for connecting e-commerce platforms, AI agent frameworks, and automation tools to **AlgoVoi** — a compliance-aware crypto payment gateway where agents negotiate a shared stablecoin settlement lane: seven native mainnet chains, with cross-chain settlement negotiated between agents on any two of them. The adapters in this repository are end-to-end tested on the seven native chains (Algorand, VOI, Hedera, Stellar, Base, Solana, Tempo).
