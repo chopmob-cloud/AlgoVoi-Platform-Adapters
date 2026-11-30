@@ -1489,3 +1489,12 @@ This repository is licensed under the [Business Source License 1.1](./LICENSE).
 - Open an issue in this repository
 - Contact via [X (@AlgoVoi)](https://x.com/AlgoVoi)
 - API: `api.algovoi.co.uk`
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-platform`](https://github.com/chopmob-cloud/algovoi-platform): the payment rails and verifiable compliance estate
+- [`AlgoVoi-MCP-Server`](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server): the MCP server exposing payment tools to Claude, Cursor and Windsurf
+- [`use-wallet-algovoi`](https://github.com/chopmob-cloud/use-wallet-algovoi): the wallet adapter for @txnlab/use-wallet v5
+- [`AlgoVoi-Hand`](https://github.com/chopmob-cloud/AlgoVoi-Hand): the compliance-first, multi-protocol payment gateway
+<!-- related:end -->
