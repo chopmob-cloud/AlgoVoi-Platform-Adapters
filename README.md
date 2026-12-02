@@ -1498,9 +1498,11 @@ Part of the AlgoVoi **payments** category — [browse the payments category](htt
 - [`algovoi-platform`](https://github.com/chopmob-cloud/algovoi-platform): the payment rails and verifiable compliance estate
 - [`AlgoVoi-MCP-Server`](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server): the MCP server exposing payment tools to Claude, Cursor and Windsurf
 - [`use-wallet-algovoi`](https://github.com/chopmob-cloud/use-wallet-algovoi): the wallet adapter for @txnlab/use-wallet v5
-- [`AlgoVoi-Hand`](https://github.com/chopmob-cloud/AlgoVoi-Hand): the compliance-first, multi-protocol payment gateway
+- `AlgoVoi-Hand`: the compliance-first, multi-protocol payment gateway
 - [`algovoi-pef`](https://github.com/chopmob-cloud/algovoi-pef): Payment Evidence Frame (PEF) v1 -- AlgoVoi canonical wrapper for payment-lifecycle receipts
 - [`algovoi-recurr`](https://github.com/chopmob-cloud/algovoi-recurr): Open format and method for AlgoVoi Recurr Tier 2 standing authorities
 - [`ap2-pq-conformance`](https://github.com/chopmob-cloud/ap2-pq-conformance): Joint canonical home for AP2 Post-Quantum cross-scheme conformance fixtures (AlgoVoi + PQSafe)
 - [`elizaos-plugin-algovoi`](https://github.com/chopmob-cloud/elizaos-plugin-algovoi): Multi-chain agent-to-agent (A2A) crypto payments for ElizaOS
+
+_Private repos, not publicly linkable: `AlgoVoi-Hand`._
 <!-- related:end -->
